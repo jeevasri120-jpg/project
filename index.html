@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>TechScroll AI</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+
+            <div class="logo">
+                Tech<span>Scroll</span> AI
+            </div>
+
+            <div class="tagline">
+                Make your scrolling smarter.
+            </div>
+
+        </header>
+
+
+        <section class="hero">
+
+            <div>
+
+                <p class="badge">
+                    AI-POWERED REEL RECOMMENDER
+                </p>
+
+                <h1>
+                    Turn your scrolling
+                    <span>into learning.</span>
+                </h1>
+
+                <p class="description">
+
+                    We analyze what you watch, like and save
+                    to discover your deeper technology interests.
+
+                    No simple keyword matching.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <section class="panel">
+
+            <div class="panel-header">
+
+                <div>
+                    <h2>Student Reel History</h2>
+
+                    <p>
+                        Select the Reels the student interacted with.
+                    </p>
+                </div>
+
+                <button
+                    id="recommendButton"
+                    onclick="getRecommendation()"
+                >
+                    ✨ Analyze Interests
+                </button>
+
+            </div>
+
+
+            <div
+                id="reelContainer"
+                class="reel-grid"
+            >
+
+            </div>
+
+        </section>
+
+
+        <section
+            id="result"
+            class="result hidden"
+        >
+
+            <div class="result-title">
+                <span>AI Recommendation</span>
+
+                <span
+                    id="aiMode"
+                    class="ai-mode"
+                >
+                </span>
+            </div>
+
+
+            <div class="output-grid">
+
+                <div class="output-card">
+
+                    <label>
+                        CURRENT REEL
+                    </label>
+
+                    <h3 id="currentReel">
+                        -
+                    </h3>
+
+                </div>
+
+
+                <div class="output-card highlight">
+
+                    <label>
+                        INTEREST DETECTED
+                    </label>
+
+                    <h3 id="interest">
+                        -
+                    </h3>
+
+                </div>
+
+
+                <div class="output-card">
+
+                    <label>
+                        CATEGORY
+                    </label>
+
+                    <h3 id="category">
+                        -
+                    </h3>
+
+                </div>
+
+
+                <div class="output-card">
+
+                    <label>
+                        DIFFICULTY
+                    </label>
+
+                    <h3 id="difficulty">
+                        -
+                    </h3>
+
+                </div>
+
+
+                <div class="output-card">
+
+                    <label>
+                        CONFIDENCE
+                    </label>
+
+                    <h3 id="confidence">
+                        -
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="explanation">
+
+                <div>
+
+                    <label>WHY</label>
+
+                    <p id="why">
+                        -
+                    </p>
+
+                </div>
+
+
+                <div>
+
+                    <label>
+                        RECOMMENDED TECH REEL
+                    </label>
+
+                    <h2 id="recommended">
+                        -
+                    </h2>
+
+                </div>
+
+
+                <div>
+
+                    <label>
+                        WHY THIS RECOMMENDATION
+                    </label>
+
+                    <p id="whyRecommendation">
+                        -
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+
+            <p>
+                TechScroll AI • Semantic interest discovery
+                for useful technology content
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
